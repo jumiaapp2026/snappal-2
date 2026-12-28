@@ -1,1 +1,1 @@
-# snappal-2
+# snappal
